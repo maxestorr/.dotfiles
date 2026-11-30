@@ -15,7 +15,8 @@ export NVIM_APPNAME=nvim
 export DISPLAY=:0
 export BROWSER=/usr/bin/wslview
 export NODE_EXTRA_CA_CERTS="$HOME/.certs/zscaler-ssl-cert.pem"
-export PODMAN_COMPOSE_IN_POD=false
+export REQUESTS_CA_BUNDLE=/etc/ssl/certs/ca-certificates.crt # Work
+export SSL_CERT_FILE=/etc/ssl/certs/ca-certificates.crt # Work
 
 # .profile default from /etc/skel/.profile
 # Need to source .bashrc
