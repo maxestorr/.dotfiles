@@ -50,3 +50,5 @@ Remember: The goal is not agreement. The goal is understanding what's true, what
 - Don't write unnecessary comments, if the code clearly describes what it does, then no comment is needed
 - Do not assert on non-essential functionality, like `mock_logger.debug.assert_called_once_with("Skipping s3 cache lookup for firm_id 123")`
 - **Testing philosophy**: Prefer result-based tests over implementation tests. Assert on what a function returns, produces, or changes in state — not on how it does it internally. Avoid asserting on mock call counts or argument signatures for non-essential paths. Tests should survive internal refactoring without breaking.
+
+@~/.claude/pstack-models.md
